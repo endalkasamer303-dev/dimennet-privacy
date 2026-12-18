@@ -188,17 +188,17 @@
 
       <h3>b) Listing Photos &amp; Media</h3>
       <p>
-        When you create or edit a real estate or vehicle listing, or upload a profile avatar or promotional campaign image, photos are compressed on your device and uploaded to secure cloud storage. Listing images are screened by automated moderation checks to verify they depict genuine properties or vehicles and to block prohibited or unrelated uploads.
+        When you create or edit a real estate or vehicle listing, or upload a profile avatar or promotional campaign image, photos are compressed on your device and uploaded to secure cloud storage. Listing images undergo a hybrid moderation process: they are first screened by automated AI vision checks to verify they depict genuine properties or vehicles and to block prohibited or unrelated uploads. When an image is flagged as uncertain or suspicious, it is routed to a DiMenNet administrator for manual review to approve or reject the listing.
       </p>
 
-      <h3>c) Direct Chat, Inspections &amp; Inquiries</h3>
+      <h3>c) Direct Chat &amp; Inquiries</h3>
       <p>
-        When buyers and owners communicate through DiMenNet's in-app messaging or schedule in-person property/vehicle inspections, we store conversation participants, message text, audio attachments (if sent), read status, and inspection details so both parties can view chat history and receive notifications.
+        When buyers and owners communicate through DiMenNet's in-app messaging, we store conversation participants, message text, audio attachments (if sent), and read status so both parties can view chat history and receive notifications.
       </p>
 
       <h3>d) Device &amp; Push Notification Tokens</h3>
       <p>
-        If you grant notification permissions on mobile, we store your Expo/FCM push token on your profile so we can deliver real-time alerts for incoming buyer/owner messages and inspection updates. Tokens are cleared when you log out or delete your account.
+        If you grant notification permissions on mobile, we store your Expo/FCM push token on your profile so we can deliver real-time alerts for incoming buyer/owner messages and account alerts. Tokens are cleared when you log out or delete your account.
       </p>
     </section>
 
@@ -217,6 +217,9 @@
         </li>
         <li>
           <strong>Google Sign-In (Optional):</strong> Used only if you explicitly choose "Continue with Google" to authenticate using your Google account email, name, and profile picture.
+        </li>
+        <li>
+          <strong>Google Gemini &amp; Groq:</strong> Temporarily process uploaded listing photos solely for automated AI vision moderation (verifying genuine properties/vehicles and flagging uncertain or prohibited content for manual admin review).
         </li>
       </ul>
     </section>
@@ -242,7 +245,10 @@
           <li>Select a reason and confirm the permanent deletion warning.</li>
         </ol>
         <p>
-          <strong>What gets deleted:</strong> Your <code>public.profiles</code> record, all published listings and uploaded listing/avatar images, favorites, inspection requests, chat conversations/messages, push tokens, and your Supabase <code>auth.users</code> credential record are permanently wiped. Deleting your account completely frees your phone number for future re-registration.
+          <strong>Can't access the app?</strong> You can also request permanent account deletion by emailing <a href="mailto:endalkasamer303@gmail.com">endalkasamer303@gmail.com</a> with your registered phone number. We will process your request and remove your account data promptly.
+        </p>
+        <p>
+          <strong>What gets deleted:</strong> Your <code>public.profiles</code> record, all published listings and uploaded listing/avatar images, favorites, chat conversations/messages, push tokens, and your Supabase <code>auth.users</code> credential record are permanently wiped. Deleting your account completely frees your phone number for future re-registration.
         </p>
       </div>
     </section>
